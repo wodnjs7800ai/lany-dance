@@ -1,0 +1,31 @@
+/* Shared responsive container + grid utilities */
+.page-container {
+  width: 100%;
+  max-width: var(--mobile-max-width);
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.responsive-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .page-container {
+    max-width: var(--user-max-width);
+    padding: 24px 32px;
+  }
+
+  .responsive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-grid.three-columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

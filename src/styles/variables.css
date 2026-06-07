@@ -1,0 +1,44 @@
+:root {
+  /* Brand colors */
+  --color-primary: #b9375d;
+  --color-primary-dark: #9f2f50;
+  --color-primary-light: #fbeaf0;
+
+  /* Text */
+  --color-text-main: #222222;
+  --color-text-sub: #666666;
+  --color-text-muted: #999999;
+
+  /* Surfaces */
+  --color-bg: #ffffff;
+  --color-bg-soft: #f9f9f9;
+  --color-border: #eaeaea;
+
+  /* Status */
+  --color-success: #2ead5b;
+  --color-warning: #f59e0b;
+  --color-danger: #e5484d;
+  --color-info: #3b82f6;
+
+  /* Social */
+  --color-kakao: #fee500;
+  --color-kakao-text: #191919;
+  --color-naver: #03c75a;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Shadow */
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.06);
+
+  /* Layout */
+  --user-max-width: 1120px;
+  --mobile-max-width: 480px;
+  --bottom-nav-height: 64px;
+  --header-height: 56px;
+  --notice-banner-height: 34px;
+}
